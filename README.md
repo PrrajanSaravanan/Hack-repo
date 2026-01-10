@@ -600,22 +600,6 @@ Low-scoring features are mapped to actionable improvement suggestions:
 
 ---
 
-## 📄 License
-
-MIT License - feel free to use for hackathons, learning, and development.
-
----
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
----
-
 <p align="center">
   Built with ❤️ for interview practice and soft-skill development
 </p>
